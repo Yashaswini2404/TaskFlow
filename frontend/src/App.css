@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #252b42;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 230px;
+  background: #252b48;
+  color: white;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  color: #a99cff;
+}
+
+.sidebar p {
+  padding: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.sidebar p:hover {
+  background: #414969;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+header p {
+  color: #777;
+  margin-top: 8px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card, .task-form, .task {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000a;
+}
+
+.card h3 {
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  color: #6555d9;
+}
+
+.task-form {
+  margin-bottom: 30px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  background: #6555d9;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  margin-top: 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.tasks h2 {
+  margin-bottom: 18px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+.task p {
+  color: #777;
+  margin: 8px 0;
+}
+
+.task span {
+  color: #6555d9;
+  font-size: 13px;
+}
+
+.actions button {
+  margin-left: 7px;
+}
+
+button.delete {
+  background: #e74c3c;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 110px;
+    padding: 15px 8px;
+  }
+
+  .main {
+    padding: 15px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
